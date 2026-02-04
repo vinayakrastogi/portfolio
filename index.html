@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Vinayak Krastogi — Terminal Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app" id="app">
+    <div class="terminal" role="application" aria-label="Terminal portfolio">
+      <div class="terminal-header">
+        <span class="dot red"></span>
+        <span class="dot yellow"></span>
+        <span class="dot green"></span>
+        <div class="title">browserIcon &gt; vinayakrastogi &gt; developer $</div>
+      </div>
+
+      <div class="terminal-body" id="terminal-body">
+        <!-- initial output & command history will go here -->
+      </div>
+
+      <div class="terminal-input" id="terminal-input" aria-hidden="true">
+        <span class="prompt">vinayakrastogi@web:~$</span>
+        <span class="cmd-wrap">
+          <span class="cmd" id="cmd-line"></span>
+          <span class="cursor" id="cursor">&nbsp;</span>
+        </span>
+      </div>
+
+      <!-- hidden actual input to capture keyboard for accessibility -->
+      <input id="hidden-input" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" aria-hidden="true">
+    </div>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

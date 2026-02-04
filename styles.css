@@ -1,0 +1,42 @@
+*{box-sizing:border-box}html,body,#app{height:100%}body{margin:0;background:#000;color:#e6e6e6;font-family:'JetBrains Mono', monospace;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+.app{display:flex;align-items:center;justify-content:center;padding:24px}
+.terminal{width:min(1000px,96vw);max-height:90vh;border:1px solid rgba(255,255,255,0.12);padding:18px;background:rgba(0,0,0,0.6);display:flex;flex-direction:column}
+.terminal-header{display:flex;align-items:center;gap:12px;padding:6px 10px;border-bottom:1px solid rgba(255,255,255,0.03);color:#ddd}
+.terminal-header .dot{width:10px;height:10px;border-radius:50%;display:inline-block}
+.terminal-header .red{background:#ff5f56}
+.terminal-header .yellow{background:#ffbd2e}
+.terminal-header .green{background:#27c93f}
+.terminal-header .title{margin-left:8px;font-weight:600}
+
+.terminal-body{padding:14px 8px;overflow:auto;flex:1;font-size:15px;line-height:1.5}
+.line{white-space:pre-wrap;margin:0 0 6px}
+.line .muted{color:#9a9a9a}
+
+.terminal-input{display:flex;align-items:center;gap:8px;padding:8px 8px;border-top:1px solid rgba(255,255,255,0.02)}
+.prompt{color:#22c55e;min-width:170px;font-weight:400}
+.prompt-inline{color:#0f7a26;font-weight:400}
+.cmd-wrap{flex:1;overflow:auto}
+.cmd{display:inline-block;white-space:pre;max-width:100%}
+.cursor{display:inline-block;vertical-align:baseline;margin-left:0;padding:0 0 0 0;line-height:1}
+.cursor::after{content:"";display:inline-block;width:1.2ch;border-bottom:2px solid #e6e6e6;transform:translateY(0.15em);animation:blink 1s ease-in-out infinite}
+@keyframes blink{50%{opacity:0}}
+
+/* small screens */
+@media (max-width:600px){.terminal{padding:12px}.prompt{min-width:120px;font-size:13px}.terminal-body{font-size:14px}}
+
+/* subtle focus outline for accessibility */
+#hidden-input:focus{outline:none}
+
+a.link{color:#82aaff;text-decoration:underline}
+.notice{color:#9a9a9a}
+.success{color:#7bd389}
+.warning{color:#ffb86b}
+.error{color:#ff6b6b}
+
+/* Light theme: page background white, terminal window light gray */
+body.theme-light{ background: #ffffff }
+.theme-light .terminal{ background: #dddddd; color: #111 }
+.theme-light .terminal-header{ color: #111; border-bottom-color: rgba(0,0,0,0.1) }
+.theme-light .prompt, .theme-light .prompt-inline{ color: #0f7a26 }
+.theme-light .muted{ color: #555 }
+.theme-light .cursor::after{ border-bottom-color: #111 }
